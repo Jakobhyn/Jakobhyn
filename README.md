@@ -2,8 +2,6 @@
 
 ### Hey, I'm Yona 👋
 
-I build Steam themes, tinker with web interfaces and run a little home lab.
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-171926?style=flat-square&logo=typescript&logoColor=61dafb) ![JavaScript](https://img.shields.io/badge/JavaScript-171926?style=flat-square&logo=javascript&logoColor=c4a7ff) ![CSS](https://img.shields.io/badge/CSS-171926?style=flat-square&logo=css&logoColor=f396cc) ![Docker](https://img.shields.io/badge/Docker-171926?style=flat-square&logo=docker&logoColor=c4a7ff)
 </div>
 
