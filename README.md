@@ -1,31 +1,27 @@
-# Hi, ich bin Jakob 👋
+![Yona — Developer · Steam themes · Self-hosting](./yona.svg)
 
-Ich lebe in Köln und bin in der Abschlussphase meines Informatikstudiums an der IU Internationalen Hochschule. Bei Designery Health wechsle ich im Januar 2027 aus der WordPress-Webentwicklung ins **Product Engineering und den IT-Support**.
+<div align="center">
 
-Am liebsten arbeite ich mit **TypeScript**. Mich interessiert, wie sich KI bei der Entwicklung einsetzen lässt und wie aus einer ersten Idee eine Anwendung wird, die im Alltag wirklich hilft.
+### Hey, I'm Yona 👋
 
-[LinkedIn](https://www.linkedin.com/in/jakob-h%C3%B6ynck-323762264/) · [GitHub-Projekte](https://github.com/Jakobhyn?tab=repositories)
+I build Steam themes, tinker with web interfaces and run a little home lab.
 
-## Projekte
+![TypeScript](https://img.shields.io/badge/TypeScript-171926?style=flat-square&logo=typescript&logoColor=61dafb) ![JavaScript](https://img.shields.io/badge/JavaScript-171926?style=flat-square&logo=javascript&logoColor=c4a7ff) ![CSS](https://img.shields.io/badge/CSS-171926?style=flat-square&logo=css&logoColor=f396cc) ![Steam](https://img.shields.io/badge/Steam-171926?style=flat-square&logo=steam&logoColor=61dafb) ![Docker](https://img.shields.io/badge/Docker-171926?style=flat-square&logo=docker&logoColor=c4a7ff) ![Linux](https://img.shields.io/badge/Linux-171926?style=flat-square&logo=linux&logoColor=f396cc)
 
-### [Lumen](https://github.com/Jakobhyn/Lumen) · Öffentliche Beta
+</div>
 
-[![Lumen – dunkles Steam-Theme mit dynamischen Akzentfarben](https://raw.githubusercontent.com/Jakobhyn/Lumen/main/docs/banner.webp)](https://github.com/Jakobhyn/Lumen)
+## ✦ [Lumen](https://github.com/Jakobhyn/Lumen) · Public beta
 
-Mit Lumen passe ich die Steam-Oberfläche über Millennium an. Die Akzentfarbe folgt dem Cover des ausgewählten Spiels, während im Hintergrund der Trailer läuft.
+A dark theme for Steam built with Millennium. The game artwork sets the accent color, and trailers play behind the logo as you browse your library.
 
-### [Giftwise](https://github.com/Projekt-ISEF01-Geschenke-Manager/ISEF01-Geschenke-Manager) · Technische Leitung im Hochschulprojekt
+[![Lumen preview showing the Steam library and store](https://raw.githubusercontent.com/Jakobhyn/Lumen/main/docs/banner.webp)](https://github.com/Jakobhyn/Lumen)
 
-Mit Giftwise können Familien Geschenkideen sammeln und absprechen, wer was besorgt. Ich habe die technische Umsetzung geplant, die Anwendung entwickelt, das Hosting eingerichtet und Pull Requests im Team geprüft.
+<div align="center">
 
-`TypeScript` · `Next.js` · `Tailwind CSS` · `Supabase` · `PostgreSQL`
+[Download the beta](https://github.com/Jakobhyn/Lumen/releases) · [Explore the code](https://github.com/Jakobhyn/Lumen) · [Report a bug](https://github.com/Jakobhyn/Lumen/issues)
 
-### [Portfolio](https://github.com/Jakobhyn/portfolio) · In Entwicklung
+</div>
 
-Meine persönliche Website entsteht auf Deutsch und Englisch. Für die interaktive Weltkugel nutze ich Three.js. Die Website teste ich mit Vitest und Playwright.
+## ⚡ Off the desktop
 
-`TypeScript` · `Next.js` · `Tailwind CSS` · `Three.js` · `GSAP`
-
-## Homelab
-
-Auf meinem Raspberry Pi 5 experimentiere ich mit Linux, Docker und selbst gehosteten Diensten. Mit Home Assistant verbinde ich Geräte verschiedener Hersteller und automatisiere unter anderem meine Beleuchtung.
+I use Docker to self-host small services and Home Assistant to make devices from different ecosystems work together. My favorite experiments are the ones I end up using every day.
