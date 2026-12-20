@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="265" viewBox="0 0 1200 265" role="img" aria-label="Yona — Developer · Steam themes · Self-hosting">
+<defs>
+<radialGradient id="cyan"><stop stop-color="#14def0" stop-opacity=".22"/><stop offset="1" stop-color="#14def0" stop-opacity="0"/></radialGradient>
+<radialGradient id="pink"><stop stop-color="#e54fce" stop-opacity=".22"/><stop offset="1" stop-color="#e54fce" stop-opacity="0"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#46e6ef"/><stop offset=".52" stop-color="#a890ff"/><stop offset="1" stop-color="#ff68b6"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#70f1f5"/><stop offset=".5" stop-color="#dedaff"/><stop offset="1" stop-color="#ffa2d1"/></linearGradient>
+
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#d5e0ff" opacity=".15"/></pattern>
+<clipPath id="screen"><rect x="2" y="2" width="1196" height="261" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#screen)">
+<rect width="1200" height="265" fill="#0c101c"/>
+<ellipse cx="285" cy="60" rx="470" ry="220" fill="url(#cyan)"/>
+<ellipse cx="915" cy="210" rx="470" ry="220" fill="url(#pink)"/>
+<rect width="1200" height="265" fill="url(#dots)"/>
+<g fill="none" stroke="url(#edge)" stroke-width="2.5"><path d="M32 58V31H59 M1141 31h27v27 M32 207v27h27 M1141 234h27v-27"/>
+<path d="M70 132H275l18-18 25 36 25-18h65 M792 132h65l25-18 25 36 18-18h205" opacity=".55"/></g>
+<g text-anchor="middle" font-family="DejaVu Sans, sans-serif"><text x="600" y="144" font-size="112" font-weight="800" letter-spacing="-5" fill="url(#ink)">Yona</text>
+<rect x="535" y="166" width="130" height="3" rx="1.5" fill="url(#edge)"/>
+<text x="600" y="211" font-size="21" letter-spacing="2" fill="#c0c9df">Developer · Steam themes · Self-hosting</text></g></g>
+<rect x="2" y="2" width="1196" height="261" rx="19" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</svg>
